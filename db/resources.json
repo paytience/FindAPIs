@@ -1,5 +1,5 @@
 {
-  "count": 15538,
+  "count": 15539,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -112150,6 +112150,16 @@
       "Documentation Link": "https://github.com/GoyaPtyLtd/RESTfm",
       "Category": "Development",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "RestoSignals",
+      "Description": "US restaurants and bars 1-6 months before they open, fused from public liquor-license, food-permit and new-business filings and scored 0-100, plus a liquor-license lookup over state records. REST API and remote MCP server.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://restosignals.com/docs",
+      "Category": "Food & Drink",
+      "Pricing": "freemium"
     },
     {
       "API Name": "Restpack",
