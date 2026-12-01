@@ -1,5 +1,5 @@
 {
-  "count": 15538,
+  "count": 15539,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -83160,6 +83160,16 @@
       "Documentation Link": "https://api.us.meisterplan.com/docs/api.html",
       "Category": "Other",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Melega Space Public Read (Beta)",
+      "Description": "Read the public beta Web3 endpoint catalogue and provider-reported component status.",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://melega.space/developers",
+      "Category": "Blockchain",
+      "Pricing": "free"
     },
     {
       "API Name": "Melissa Cloud Business Coder",
