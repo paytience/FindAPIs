@@ -83162,6 +83162,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "Melega Space Public Read (Beta)",
+      "Description": "Read the public beta Web3 endpoint catalogue and provider-reported component status.",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://melega.space/developers",
+      "Category": "Blockchain",
+      "Pricing": "free"
+    },
+    {
       "API Name": "Melissa Cloud Business Coder",
       "Description": "The Melissa Cloud Business Coder Web Service searches for Business Demographics data based on the address and company name. It provides a way to search for businesses using the phone number, stock ticker, and web address, discover business SIC codes, sales volumes, employee sizes, phone numbers and more. Melissa specializes in global contact data quality and mailing preparation solutions for both small businesses and large enterprises.",
       "Auth": "",
