@@ -54612,6 +54612,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "GetYouTubeTranscript",
+      "Description": "Get the transcript of a YouTube video as JSON, with optional timestamps, in any caption language the video has. Also YouTube search, channel uploads and playlist videos. Free credits on sign-up.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://getyoutubetranscript.com/docs",
+      "Category": "Video",
+      "Pricing": "freemium"
+    },
+    {
       "API Name": "Gfycat",
       "Description": "Jiffier GIFs",
       "Auth": "OAuth",
