@@ -112152,6 +112152,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "RestoSignals",
+      "Description": "US restaurants and bars 1-6 months before they open, fused from public liquor-license, food-permit and new-business filings and scored 0-100, plus a liquor-license lookup over state records. REST API and remote MCP server.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://restosignals.com/docs",
+      "Category": "Food & Drink",
+      "Pricing": "freemium"
+    },
+    {
       "API Name": "Restpack",
       "Description": "Provides screenshot, HTML to PDF and content extraction APIs",
       "Auth": "apiKey",
