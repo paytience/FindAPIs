@@ -80402,6 +80402,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "MacroDial Knowledge",
+      "Description": "Read-only macroeconomic research definitions, methods, modules, and factor metadata.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://macrodial.org/ai-resources",
+      "Category": "Finance",
+      "Pricing": "free"
+    },
+    {
       "API Name": "MacroFab",
       "Description": "The MacroFab REST API allows developers to access and integrate the functionality of MacroFab with other applications. Some example API methods include retrieving and managing projects, retrieving and managing orders, and managing users. MacroFab is a service that helps with manufacturing for hardware startups.",
       "Auth": "",
