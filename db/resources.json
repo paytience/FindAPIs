@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -68610,6 +68610,16 @@
       "Documentation Link": "https://www.insto.co.uk/docs",
       "Category": "Business",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "InStockFetch",
+      "Description": "Target US stock, prices, product search and reviews. Eligible accounts get 100 free units once.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://instockfetch.com/docs",
+      "Category": "Shopping",
+      "Pricing": "freemium"
     },
     {
       "API Name": "Instructure Canvas",
