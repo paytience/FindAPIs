@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -73500,6 +73500,16 @@
       "Documentation Link": "https://app.jobspikr.com",
       "Category": "Jobs",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "JobsPipe",
+      "Description": "Free tier with 1,000 jobs and a no-key sandbox; normalized job postings from 57 sources, with MCP",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://docs.jobspipe.dev",
+      "Category": "Jobs",
+      "Pricing": "freemium"
     },
     {
       "API Name": "John Deere Logistics",
