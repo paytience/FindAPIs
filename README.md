@@ -34,6 +34,7 @@
 | [Cryptocurrency](./categories/cryptocurrency.md) | 299 |
 | [Currency Exchange](./categories/currency-exchange.md) | 44 |
 | [Data Validation](./categories/data-validation.md) | 13 |
+| [GrexLabs](https://grexlabs.in) | OpenAI-compatible LLM API gateway, 304 models, 21 keyless free |
 | [Development](./categories/development.md) | 2206 |
 | [Dictionaries](./categories/dictionaries.md) | 11 |
 | [Documents & Productivity](./categories/documents-and-productivity.md) | 173 |
