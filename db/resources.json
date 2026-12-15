@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -62300,6 +62300,16 @@
       "Documentation Link": "http://codecanyon.net/item/health-topics-net-bilingual-health-topic-api/8614190",
       "Category": "Health",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Health Vietnam",
+      "Description": "Zero-auth medical reference, knowledge graph, and clinical calculator REST API + Remote MCP server.",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://github.com/healthvietnam/healthvietnam.com",
+      "Category": "Health",
+      "Pricing": "free"
     },
     {
       "API Name": "Healthcare.gov",
