@@ -86153,7 +86153,7 @@
     },
     {
       "API Name": "mindGo",
-      "Description": "OpenAI-compatible multi-model API aggregation with one key for many models; free trial credits",
+      "Description": "Vertical AI agent platform (quality radar, research workflows, deliverable drive) + multi-model API",
       "Auth": "apiKey",
       "HTTPS": true,
       "Cors": "no",
