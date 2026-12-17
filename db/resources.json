@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -86150,6 +86150,16 @@
       "Documentation Link": "https://github.com/Mindflash/mf-api-example",
       "Category": "Business",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "mindGo",
+      "Description": "OpenAI-compatible multi-model API aggregation with one key for many models; free trial credits",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://www.mindgoai.com/help/",
+      "Category": "Machine Learning",
+      "Pricing": "freemium"
     },
     {
       "API Name": "Mindjet",
