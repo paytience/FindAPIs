@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -91410,6 +91410,16 @@
       "Documentation Link": "http://help.neoncrm.com",
       "Category": "Cloud Storage & File Sharing",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "NeoMundi Evidence Verification",
+      "Description": "Verify the signature and digest of an issued AI measurement contract by request ID.",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://github.com/neomundi-io#measure-in-five-lines",
+      "Category": "Data Validation",
+      "Pricing": "free"
     },
     {
       "API Name": "NeoSpeech",
