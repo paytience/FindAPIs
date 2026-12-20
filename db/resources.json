@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -17620,6 +17620,16 @@
       "Documentation Link": "https://bitpay.com/api#resource-Rates",
       "Category": "Cryptocurrency",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Bitpont Public Market Data",
+      "Description": "Read onchain markets, lending rates and liquidity pools with source observation times",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://www.bitpont.com/developers/markets/",
+      "Category": "Cryptocurrency",
+      "Pricing": "freemium"
     },
     {
       "API Name": "Bitport",
