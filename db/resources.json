@@ -1,5 +1,5 @@
 {
-  "count": 15531,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -17322,6 +17322,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "Bitculator Crypto Market Data API",
+      "Description": "Crypto market data over REST: live prices averaged across 16 exchanges, market caps, OHLCV price history, Fear & Greed and altseason indices, technical indicators and verdicts per coin, exchange trust scores, liquidations and currency conversion. Responses use decimal strings for exact prices.\n\nFree plan with 10,000 requests a month, an OpenAPI spec and official open-source SDKs for Python, TypeScript, Go, PHP, Rust, Java, .NET and C++. Also available as an MCP server for AI assistants.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://bitculator.com/en/documentation/api/v1",
+      "Category": "Cryptocurrency",
+      "Pricing": "unknown"
+    },
+    {
       "API Name": "Bitcurex",
       "Description": "Bitcurex is a Bitcoin trading system that allows users to purchase, hold, trade, and sell Bitcoins within the Bitcurex community. The Bitcurex API allows the user to manipulate his or her trading account using trading bots. The API allows calls to get funds, get orders, buy or sell Bitcoins, cancel orders, get transaction history, and withdraw funds. The service uses REST calls and returns JSON.",
       "Auth": "",
@@ -22868,6 +22878,16 @@
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "http://www.careeronestop.org/WebServices/WebServices.aspx",
+      "Category": "Jobs",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "CareJobs.Now Healthcare Jobs and Pay API",
+      "Description": "Free, no-key JSON API (CORS enabled) for US healthcare jobs: open jobs by kind of job and employer (roles.json) and posted hourly pay by kind of job (pay.json, pay.csv). Also a remote MCP server at https://carejobs.now/api/mcp. CC BY 4.0, refreshed daily.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://carejobs.now/data",
       "Category": "Jobs",
       "Pricing": "unknown"
     },
@@ -35042,6 +35062,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "Datacircle",
+      "Description": "Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://api.datacircle.dev/v1/openapi.json",
+      "Category": "Business",
+      "Pricing": "free"
+    },
+    {
       "API Name": "DataCite",
       "Description": "The DataCite REST API allows users to retrieve, query and browse DataCite DOI (Digital Object Identifier) metadata records. The API is (generally) RESTFUL and returns results in JSON, as the API follows the JSON API specification. The DataCite REST API is not intended for creating DOIs or metadata records. The API does NOT require authentication.Other alternatives to retrieve, query and browse DataCite DOI metadata records include DataCite OAI-PMH service and the DataCite Search service. OAI-PMH is used primarily for the bulk harvesting of metadata, and DataCite Search – which uses the DataCite REST API under the hood – provides a web interface to retrieve, query and browse DataCite metadata records.DataCite is a global non-profit organization that provides persistent identifiers (DOIs) for research data. Their goal is to help the research community locate, identify, and cite research data with confidence.",
       "Auth": "",
@@ -41569,6 +41599,16 @@
       "Cors": "",
       "Documentation Link": "https://ecometrica.com/products/our-impacts",
       "Category": "Development",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Ecommerce Data API",
+      "Description": "Paid REST API and MCP service for Amazon product, keyword, traffic, market and trademark data. Built for ecommerce research, seller automation and AI agents. Coverage varies by endpoint and marketplace.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://ecommercedataapi.com/docs",
+      "Category": "Shopping",
       "Pricing": "unknown"
     },
     {
@@ -52552,6 +52592,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "G Maps Crawl Search API",
+      "Description": "Search Google Maps by keyword and location and receive up to 20 businesses per request as structured JSON. Use REST or MCP with an API workspace key. API Free includes 20 monthly requests; paid plans start at $15/month, with additional-request charges on paid plans.",
+      "Auth": "Bearer",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://gmapscrawl.com/docs",
+      "Category": "Geocoding",
+      "Pricing": "unknown"
+    },
+    {
       "API Name": "G-language GAE",
       "Description": "G-language Genome Analysis Environment (G-language GAE) is a set of Perl libraries for genome sequence analysis. It includes more than 100 original analysis programs and tends to focus on bacterial genome analysis. Programs are provided for identifying binding sites, analyzing nucleotide composition bias, analyzing the distribution of oligonucleotides, analyzing codons and predicted expression levels, and visualizing genomic information.\nThese functions are offered via REST and SOAP APIs to promote interoperability with other programming languages and bioinformatics software tools.",
       "Auth": "",
@@ -58053,16 +58103,6 @@
     },
     {
       "API Name": "Google Docs",
-      "Description": "API to read, write, and format Google Docs documents",
-      "Auth": "OAuth",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://developers.google.com/docs/api/reference/rest",
-      "Category": "Development",
-      "Pricing": "free"
-    },
-    {
-      "API Name": "Google Docs",
       "Description": "Reads and writes Google Docs documents.",
       "Auth": "OAuth",
       "HTTPS": true,
@@ -58070,6 +58110,16 @@
       "Documentation Link": "https://developers.google.com/docs/api/",
       "Category": "Development",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Google Docs",
+      "Description": "API to read, write, and format Google Docs documents",
+      "Auth": "OAuth",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://developers.google.com/docs/api/reference/rest",
+      "Category": "Development",
+      "Pricing": "free"
     },
     {
       "API Name": "Google DoubleClick Ad Exchange Seller",
@@ -58493,21 +58543,21 @@
     },
     {
       "API Name": "Google Knowledge Graph Search",
-      "Description": "Searches the Google Knowledge Graph for entities.",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://developers.google.com/knowledge-graph/",
-      "Category": "Development",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Google Knowledge Graph Search",
       "Description": "The Google Knowledge Graph Search API is a tool that helps users find entities within the Google Knowledge Graph. Some of the features provided by the Google Knowledge Graph Search API are: get a ranked list of the most notable entities that match certain criteria; ability to predictably complete entities in a search box; and annotate and organize content using the Knowledge Graph entities. The Google Knowledge Graph is an innovative knowledge base used to enhance Google's search results with semantic-search information gathered from a variety of sources.",
       "Auth": "",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://developers.google.com/knowledge-graph",
+      "Category": "Development",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Google Knowledge Graph Search",
+      "Description": "Searches the Google Knowledge Graph for entities.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://developers.google.com/knowledge-graph/",
       "Category": "Development",
       "Pricing": "unknown"
     },
@@ -59203,16 +59253,6 @@
     },
     {
       "API Name": "Google Sheets",
-      "Description": "API to read, write, and format Google Sheets data",
-      "Auth": "OAuth",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://developers.google.com/sheets/api/reference/rest",
-      "Category": "Development",
-      "Pricing": "free"
-    },
-    {
-      "API Name": "Google Sheets",
       "Description": "Reads and writes Google Sheets.",
       "Auth": "OAuth",
       "HTTPS": true,
@@ -59220,6 +59260,16 @@
       "Documentation Link": "https://developers.google.com/sheets/api/",
       "Category": "Development",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Google Sheets",
+      "Description": "API to read, write, and format Google Sheets data",
+      "Auth": "OAuth",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://developers.google.com/sheets/api/reference/rest",
+      "Category": "Development",
+      "Pricing": "free"
     },
     {
       "API Name": "Google Shopping Content",
@@ -64029,6 +64079,16 @@
       "Cors": "",
       "Documentation Link": "https://www.hpi.co.uk/vehicle-data-api.html",
       "Category": "Open Data",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "HProxy Free Proxy API",
+      "Description": "Free, no-key JSON API from HProxy: a live public proxy list filterable by country, protocol, anonymity, ASN, port and subnet (GET /api/proxy-list), a proxy checker for one proxy or up to 1,000 per call (/api/proxy-check), and an IP lookup for one address or batches of up to 100,000 (/api/ip). CORS enabled.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://hproxy.com/docs/free-proxy-list",
+      "Category": "Development",
       "Pricing": "unknown"
     },
     {
@@ -69193,22 +69253,22 @@
     },
     {
       "API Name": "Interzoid Get Full Name Parsed Match Similarity Key",
-      "Description": "This API provides a similarity key used to match with other similar full name data when data fields are parsed into first name and last name components, including for purposes of deduplication, fuzzy matching, or merging of datasets. A much higher match rate will be achieved by matching on the similarity key rather than the data itself. This API is for full name data where first and last name are in separate fields. Use the Full Name Similarity Key API for first and last name data that are in the same field.",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://www.interzoid.com",
-      "Category": "Development",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Interzoid Get Full Name Parsed Match Similarity Key",
       "Description": "The Interzoid Parsed Name Match API provides an algorithmically generated similarity key used to match with parsed full name data. This API uses JSON for responses, and API Keys for authentication. Interzoid powers data-driven applications with several tools based on spelling variation analysis, learning methods, and specific language knowledge.",
       "Auth": "",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://www.interzoid.com/services/getfullnameparsedmatch",
       "Category": "Open Data",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Interzoid Get Full Name Parsed Match Similarity Key",
+      "Description": "This API provides a similarity key used to match with other similar full name data when data fields are parsed into first name and last name components, including for purposes of deduplication, fuzzy matching, or merging of datasets. A much higher match rate will be achieved by matching on the similarity key rather than the data itself. This API is for full name data where first and last name are in separate fields. Use the Full Name Similarity Key API for first and last name data that are in the same field.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://www.interzoid.com",
+      "Category": "Development",
       "Pricing": "unknown"
     },
     {
@@ -81363,21 +81423,21 @@
     },
     {
       "API Name": "Mapbox Geocoding",
-      "Description": "The Mapbox Geocoding API does forward geocoding (search place names and return coordinates) and reverse geocoding (search coordinates and return place names)",
-      "Auth": "apiKey",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://docs.mapbox.com/api",
-      "Category": "Geocoding",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Mapbox Geocoding",
       "Description": "The Mapbox Geocoding API does two things: geocoding and reverse geocoding. Geocoding lets you convert location text into geographic coordinates. Reverse geocoding turns geographic coordinates into place names. Mapbox is an open source mapping platform for developers.",
       "Auth": "",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://www.mapbox.com/developers/api",
+      "Category": "Geocoding",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Mapbox Geocoding",
+      "Description": "The Mapbox Geocoding API does forward geocoding (search place names and return coordinates) and reverse geocoding (search coordinates and return place names)",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://docs.mapbox.com/api",
       "Category": "Geocoding",
       "Pricing": "unknown"
     },
@@ -85883,22 +85943,22 @@
     },
     {
       "API Name": "Microsoft Translator",
-      "Description": "The Microsoft Translator API is a cloud based machine translation service. It lets users translate text, pictures, websites, documents and full conversations in over 60 languages within their websites and applications. Microsoft Translator Text API is part of the Microsoft Cognitive Services API collection of machine learning and AI algorithms in the cloud.",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-info-overview",
-      "Category": "Other",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Microsoft Translator",
       "Description": "Real-time translation for 100+ languages.",
       "Auth": "apiKey",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://docs.microsoft.com/en-us/azure/cognitive-services/translator",
       "Category": "Text Analysis",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Microsoft Translator",
+      "Description": "The Microsoft Translator API is a cloud based machine translation service. It lets users translate text, pictures, websites, documents and full conversations in over 60 languages within their websites and applications. Microsoft Translator Text API is part of the Microsoft Cognitive Services API collection of machine learning and AI algorithms in the cloud.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://docs.microsoft.com/en-us/azure/cognitive-services/translator/translator-info-overview",
+      "Category": "Other",
       "Pricing": "unknown"
     },
     {
@@ -88733,16 +88793,6 @@
     },
     {
       "API Name": "Musixmatch",
-      "Description": "Music",
-      "Auth": "apiKey",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://developer.musixmatch.com/",
-      "Category": "Music",
-      "Pricing": "free"
-    },
-    {
-      "API Name": "Musixmatch",
       "Description": "Musixmatch lyrics API is a robust service that permits you to search and retrieve lyrics in the simplest possible way. It just works.\n\nInclude millions of licensed lyrics on your website or in your application legally.\n\nThe fastest, most powerful and legal way to display lyrics on your website or in your application.\n\n#### Read musixmatch API Terms & Conditions and the Privacy Policy:\nBefore getting started, you must take a look at the [API Terms & Conditions](http://musixmatch.com/apiterms/) and the [Privacy Policy](https://developer.musixmatch.com/privacy). We’ve worked hard to make this service completely legal so that we are all protected from any foreseeable liability. Take the time to read this stuff.\n\n#### Register for an API key:\nAll you need to do is [register](https://developer.musixmatch.com/signup) in order to get your API key, a mandatory parameter for most of our API calls. It’s your personal identifier and should be kept secret:\n\n```\n  https://api.musixmatch.com/ws/v1.1/track.get?apikey=YOUR_API_KEY\n```\n#### Integrate the musixmatch service with your web site or application\nIn the most common scenario you only need to implement two API calls: \nThe first call is to match your catalog to ours using the [track.search](#!/Track/get_track_search) function and the second is to get the lyrics using the [track.lyrics.get](#!/Lyrics/get_track_lyrics_get) api. That’s it!\n\n## API Methods\nWhat does the musiXmatch API do?\n\nThe musiXmatch API allows you to read objects from our huge 100% licensed lyrics database.\n\nTo make your life easier we are providing you with one or more examples to show you how it could work in the wild. You’ll find both the API request and API response in all the available output formats for each API call. Follow the links below for the details.\n\nThe current API version is 1.1, the root URL is located at https://api.musixmatch.com/ws/1.1/\n\nSupported input parameters can be found on the page [Input Parameters](https://developer.musixmatch.com/documentation/input-parameters). Use UTF-8 to encode arguments when calling API methods.\n\nEvery response includes a status_code. A list of all status codes can be consulted at [Status Codes](https://developer.musixmatch.com/documentation/status-codes).\n\n## Music meta data\nThe musiXmatch api is built around lyrics, but there are many other data we provide through the api that can be used to improve every existent music service.\n\n## Track\nInside the track object you can get the following extra information:\n\n### TRACK RATING\n\nThe track rating is a score 0-100 identifying how popular is a song in musixmatch.\n\nYou can use this information to sort search results, like the most popular songs of an artist, of a music genre, of a lyrics language.\n\n### INSTRUMENTAL AND EXPLICIT FLAGS\n\nThe instrumental flag identifies songs with music only, no lyrics.\n\nThe explicit flag identifies songs with explicit lyrics or explicit title. We're able to identify explicit words and set the flag for the most common languages.\n\n### FAVOURITES\n\nHow many users have this song in their list of favourites.\n\nCan be used to sort tracks by num favourite to identify more popular tracks within a set.\n\n### MUSIC GENRE\n\nThe music genere of the song.\n\nCan be used to group songs by genre, as input for similarity alghorithms, artist genre identification, navigate songs by genere, etc.\n\n### SONG TITLES TRANSLATIONS\n\nThe track title, as translated in different lanauages, can be used to display the right writing for a given user, example:\n\nLIES (Bigbang) becomes 在光化門 in chinese\nHALLELUJAH (Bigbang) becomes ハレルヤ in japanese\n\n\n## Artist\nInside the artist object you can get the following nice extra information:\n\n### COMMENTS AND COUNTRY\n\nAn artist comment is a short snippet of text which can be mainly used for disambiguation.\n\nThe artist country is the born country of the artist/group\n\nThere are two perfect search result if you search by artist with the keyword \"U2\". Indeed there are two distinct music groups with this same name, one is the most known irish group of Bono Vox, the other is a less popular (world wide speaking) group from Japan.\n\nHere's how you can made use of the artist comment in your search result page:\n\nU2 (Irish rock band)\nU2 (あきやまうに)\nYou can also show the artist country for even better disambiguation:\n\nU2 (Irish rock band) from Ireland\nU2 (あきやまうに) from Japan\nARTIST TRANSLATIONS\n\nWhen you create a world wide music related service you have to take into consideration to display the artist name in the user's local language. These translation are also used as aliases to improve the search results.\n\nLet's use PSY for this example.\n\nWestern people know him as PSY but korean want to see the original name 싸이.\n\nUsing the name translations provided by our api you can show to every user the writing they expect to see.\n\nFurthermore, when you search for \"psy gangnam style\" or \"싸이 gangnam style\" with our search/match api you will still be able to find the song.\n\n### ARTIST RATING\n\nThe artist rating is a score 0-100 identifying how popular is an artist in musixmatch.\n\nYou can use this information to build charts, for suggestions, to sort search results. In the example above about U2, we use the artist rating to show the irish band before the japanese one in our serp.\n\n### ARTIST MUSIC GENRE\n\nWe provide one or more main artist genre, this information can be used to calculate similar artist, suggestions, or the filter a search by artist genre.\n\n\n\n## Album\nInside the album object you can get the following nice extra information:\n\n### ALBUM RATING\n\nThe album rating is a score 0-100 identifying how popular is an album in musixmatch.\n\nYou can use this information to sort search results, like the most popular albums of an artist.\n\n### ALBUM RATING\n\nThe album rating is a score 0-100 identifying how popular is an album in musixmatch.\n\nYou can use this information to sort search results, like the most popular albums of an artist.\n\n### ALBUM COPYRIGHT AND LABEL\n\nFor most of our albums we can provide extra information like for example:\n\nLabel: Universal-Island Records Ltd.\nCopyright: (P) 2013 Rubyworks, under license to Columbia Records, a Division of Sony Music Entertainment.\nALBUM TYPE AND RELEASE DATE\n\nThe album official release date can be used to sort an artist's albums view starting by the most recent one.\n\nAlbum can also be filtered or grouped by type: Single, Album, Compilation, Remix, Live. This can help to build an artist page with a more organized structure.\n\n### ALBUM MUSIC GENRE\n\nFor most of the albums we provide two groups of music genres. Primary and secondary. This information can be used to help user navigate albums by genre.\n\nAn example could be:\n\nPrimary genere: POP\nSecondary genre: K-POP or Mandopop",
       "Auth": "apiKey",
       "HTTPS": true,
@@ -88750,6 +88800,16 @@
       "Documentation Link": "https://musixmatch.com",
       "Category": "Music",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Musixmatch",
+      "Description": "Music",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://developer.musixmatch.com/",
+      "Category": "Music",
+      "Pricing": "free"
     },
     {
       "API Name": "MuslimSalat.com",
@@ -108552,6 +108612,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "Qovia",
+      "Description": "Qovia gives developers and AI agents one API key for public data from Douyin, Xiaohongshu (RedNote), Bilibili, Weibo, Kuaishou, Zhihu, Taobao/JD reviews, TikTok, YouTube, Instagram and X. 100+ endpoints return posts, comments, creator profiles, hot lists and search results in the same response envelope; posts, notes and videos share one record shape. Plug it into Claude, Cursor or VS Code as a remote MCP server. You only pay for calls that return data, and new accounts get 50 trial calls.",
+      "Auth": "Bearer",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://qovia.ai/docs/",
+      "Category": "Social",
+      "Pricing": "unknown"
+    },
+    {
       "API Name": "QR code",
       "Description": "Create an easy to read QR code and URL shortener",
       "Auth": "",
@@ -108713,22 +108783,22 @@
     },
     {
       "API Name": "Qualtrics",
-      "Description": "The service allows applications to integrate survey functionality, with specification of questions to ask, conditional display of questions depending on answers to prior questions, and aggregation and reporting of responses. It is intended to support academic research, customer service, preference polling, internal communications and employee feedback, and related functions.\nAPI methods support creation of survey questions with a range of response options, designation of survey recipients (either individuals or panels), questionnaire display, and logging of responses. Methods also support retrieval of response data for analysis outside the system.",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://api.qualtrics.com/",
-      "Category": "Other",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Qualtrics",
       "Description": "Work with Qualtrics surveys, distributions and response events",
       "Auth": "apiKey",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://qualtrics.com",
       "Category": "Development",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Qualtrics",
+      "Description": "The service allows applications to integrate survey functionality, with specification of questions to ask, conditional display of questions depending on answers to prior questions, and aggregation and reporting of responses. It is intended to support academic research, customer service, preference polling, internal communications and employee feedback, and related functions.\nAPI methods support creation of survey questions with a range of response options, designation of survey recipients (either individuals or panels), questionnaire display, and logging of responses. Methods also support retrieval of response data for analysis outside the system.",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://api.qualtrics.com/",
+      "Category": "Other",
       "Pricing": "unknown"
     },
     {
@@ -123432,6 +123502,16 @@
       "Pricing": "unknown"
     },
     {
+      "API Name": "SoldFetch",
+      "Description": "SoldFetch is an eBay listing data API for apps, agents, and resale research. Search sold and active listings, browse categories, and retrieve item details through REST or MCP. Markets: ebay.com, ebay.co.uk, and ebay.de. Free 100 units; paid plans from $9/month. Independent, not affiliated with eBay.\n\nWebsite: https://soldfetch.com/\nOpenAPI: https://soldfetch.com/api/v1/openapi.json\nMCP: https://soldfetch.com/api/mcp\nContact: contact@ricciflow.io",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://docs.soldfetch.com/",
+      "Category": "Shopping",
+      "Pricing": "unknown"
+    },
+    {
       "API Name": "Soldo Business Webhooks",
       "Description": "The Soldo Business Webhooks API allows users to receive near real-time notifications of events happening in your account. Soldo supports products that extend Open Banking services and integrate with business logistics.",
       "Auth": "",
@@ -129012,16 +129092,6 @@
       "Pricing": "unknown"
     },
     {
-      "API Name": "The Jobs",
-      "Description": "US and Canada employer job data, search and change feeds; 250 free records/month via RapidAPI",
-      "Auth": "apiKey",
-      "HTTPS": true,
-      "Cors": "no",
-      "Documentation Link": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
-      "Category": "Jobs",
-      "Pricing": "freemium"
-    },
-    {
       "API Name": "TÃ¥gtider Trains",
       "Description": "Train is a site that compares continuous traffic information direct from the Transport Administration of Sweden. The Train API is a way to lookup current train times and integrate this data with third party services. The API has methods for looking up stations, departures, arrivals, transfers and more. It uses RESTful calls and responses are formatted in XML and JSON.",
       "Auth": "",
@@ -131603,16 +131673,6 @@
     },
     {
       "API Name": "The Guardian",
-      "Description": "Access all the content the Guardian creates, categorised by tags and section",
-      "Auth": "apiKey",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "http://open-platform.theguardian.com/",
-      "Category": "News",
-      "Pricing": "free"
-    },
-    {
-      "API Name": "The Guardian",
       "Description": "Access articles and content from The Guardian newspaper.",
       "Auth": "apiKey",
       "HTTPS": true,
@@ -131620,6 +131680,16 @@
       "Documentation Link": "https://open-platform.theguardian.com/documentation",
       "Category": "News",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "The Guardian",
+      "Description": "Access all the content the Guardian creates, categorised by tags and section",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "http://open-platform.theguardian.com/",
+      "Category": "News",
+      "Pricing": "free"
     },
     {
       "API Name": "The Hollowverse GraphQL",
@@ -131650,6 +131720,16 @@
       "Documentation Link": "https://theipapi.com",
       "Category": "Geocoding",
       "Pricing": "free"
+    },
+    {
+      "API Name": "The Jobs",
+      "Description": "Search US and Canadian jobs and track changes. RapidAPI includes 250 free job records a month.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
+      "Category": "Jobs",
+      "Pricing": "freemium"
     },
     {
       "API Name": "The Keep",
@@ -132233,16 +132313,6 @@
     },
     {
       "API Name": "They Said So Quotes",
-      "Description": "Quotes Trusted by many fortune brands around the world",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://theysaidso.com/api/",
-      "Category": "Personality",
-      "Pricing": "free"
-    },
-    {
-      "API Name": "They Said So Quotes",
       "Description": "They Said So Quotes API offers a complete feature rich REST API access to its quotes platform.  This is the documentation for the world famous [quotes API](https://theysaidso.com/api).  If you are a subscriber and you are trying this from a console add 'X-TheySaidSo-Api-Secret' header and add your api key as the header value. You can test and play with the API right here on this web page. For using the private end points and subscribing to the API please visit https://theysaidso.com/api.",
       "Auth": "apiKey",
       "HTTPS": true,
@@ -132250,6 +132320,16 @@
       "Documentation Link": "https://theysaidso.com/api/quote",
       "Category": "Machine Learning",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "They Said So Quotes",
+      "Description": "Quotes Trusted by many fortune brands around the world",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://theysaidso.com/api/",
+      "Category": "Personality",
+      "Pricing": "free"
     },
     {
       "API Name": "TheySay AffectR",
@@ -134853,22 +134933,22 @@
     },
     {
       "API Name": "Tradematic Cloud",
-      "Description": "Tradematic Cloud is a back-end infrastructure for building investment and trading apps. It’s a powerful algorithmic trading engine + API + ready-made adapters to stock and forex brokers, crypto exchanges, and market data providers. 12+ exchanges, 5 asset classes, 150 indicators. You can use it as a cloud API, or you can deploy it on your servers. See examples of applications to build with Tradematic Cloud at https://tradematic.cloud",
-      "Auth": "",
-      "HTTPS": true,
-      "Cors": "",
-      "Documentation Link": "https://tradematic.cloud",
-      "Category": "Finance",
-      "Pricing": "unknown"
-    },
-    {
-      "API Name": "Tradematic Cloud",
       "Description": "### Overview\nTradematic Cloud is a trading infrastructure for building investment services.\n\nIt’s a trading engine + API + ready-made adapters to stock and forex brokers, crypto exchanges, and market data providers.\n\nYou can use it as a cloud API, or you can deploy it on your servers. \n\n\n\n### How to use Tradematic Cloud API\n\nSign up at [tradematic.cloud](https://tradematic.cloud). After signing up, you will receive your API key.\n\n### Authorization\n\nAdd the 'X-API-KEY' header with your API key to each request.\n\n### Examples of writing code with Tradematic Cloud API\n\nExamples are available at [tradematic.cloud](https://tradematic.cloud). \n\n### Swagger (.yaml) File\nSwagger (.yaml) file can be found [here](http://tradematic.cloud/sdk/swagger.yaml).",
       "Auth": "apiKey",
       "HTTPS": true,
       "Cors": "",
       "Documentation Link": "https://tradematic.com",
       "Category": "Development",
+      "Pricing": "unknown"
+    },
+    {
+      "API Name": "Tradematic Cloud",
+      "Description": "Tradematic Cloud is a back-end infrastructure for building investment and trading apps. It’s a powerful algorithmic trading engine + API + ready-made adapters to stock and forex brokers, crypto exchanges, and market data providers. 12+ exchanges, 5 asset classes, 150 indicators. You can use it as a cloud API, or you can deploy it on your servers. See examples of applications to build with Tradematic Cloud at https://tradematic.cloud",
+      "Auth": "",
+      "HTTPS": true,
+      "Cors": "",
+      "Documentation Link": "https://tradematic.cloud",
+      "Category": "Finance",
       "Pricing": "unknown"
     },
     {
@@ -141550,6 +141630,16 @@
       "Documentation Link": "https://github.com/macsplit/urltomarkdown",
       "Category": "Documents & Productivity",
       "Pricing": "free"
+    },
+    {
+      "API Name": "URL to Price",
+      "Description": "Send a product page URL from any online store, get JSON: price, old (crossed out) price, currency, in stock or not, title, images, brand, part number and specs. Pages are loaded by real browsers, so it works on JavaScript-heavy stores and marketplaces. REST, API key, OpenAPI description at https://urltoprice.com/openapi.json. Paid monthly plans; 1,000 free responses once after email confirmation; only responses with a price or an out-of-stock answer count.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://urltoprice.com/docs",
+      "Category": "Shopping",
+      "Pricing": "unknown"
     },
     {
       "API Name": "URL2Picture",

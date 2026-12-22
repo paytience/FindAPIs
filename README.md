@@ -16,7 +16,7 @@
 
 ## Categories
 
-**15530 APIs** across **53 categories**
+**15539 APIs** across **53 categories**
 
 | Category | APIs |
 |----------|------|
@@ -27,14 +27,14 @@
 | [Authentication & Authorization](./categories/authentication-and-authorization.md) | 103 |
 | [Blockchain](./categories/blockchain.md) | 89 |
 | [Books](./categories/books.md) | 52 |
-| [Business](./categories/business.md) | 972 |
+| [Business](./categories/business.md) | 973 |
 | [Calendar](./categories/calendar.md) | 17 |
 | [Cloud Storage & File Sharing](./categories/cloud-storage-and-file-sharing.md) | 398 |
 | [Continuous Integration](./categories/continuous-integration.md) | 7 |
-| [Cryptocurrency](./categories/cryptocurrency.md) | 298 |
+| [Cryptocurrency](./categories/cryptocurrency.md) | 299 |
 | [Currency Exchange](./categories/currency-exchange.md) | 44 |
 | [Data Validation](./categories/data-validation.md) | 13 |
-| [Development](./categories/development.md) | 2205 |
+| [Development](./categories/development.md) | 2206 |
 | [Dictionaries](./categories/dictionaries.md) | 11 |
 | [Documents & Productivity](./categories/documents-and-productivity.md) | 173 |
 | [Email](./categories/email.md) | 275 |
@@ -44,10 +44,10 @@
 | [Finance](./categories/finance.md) | 1530 |
 | [Food & Drink](./categories/food-and-drink.md) | 87 |
 | [Games & Comics](./categories/games-and-comics.md) | 270 |
-| [Geocoding](./categories/geocoding.md) | 579 |
+| [Geocoding](./categories/geocoding.md) | 580 |
 | [Government](./categories/government.md) | 354 |
 | [Health](./categories/health.md) | 195 |
-| [Jobs](./categories/jobs.md) | 106 |
+| [Jobs](./categories/jobs.md) | 107 |
 | [Machine Learning](./categories/machine-learning.md) | 249 |
 | [Music](./categories/music.md) | 216 |
 | [News](./categories/news.md) | 53 |
@@ -62,8 +62,8 @@
 | [Programming](./categories/programming.md) | 9 |
 | [Science & Math](./categories/science-and-math.md) | 335 |
 | [Security](./categories/security.md) | 339 |
-| [Shopping](./categories/shopping.md) | 507 |
-| [Social](./categories/social.md) | 755 |
+| [Shopping](./categories/shopping.md) | 510 |
+| [Social](./categories/social.md) | 756 |
 | [Sports & Fitness](./categories/sports-and-fitness.md) | 274 |
 | [Test Data](./categories/test-data.md) | 72 |
 | [Text Analysis](./categories/text-analysis.md) | 24 |
