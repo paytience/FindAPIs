@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -131720,6 +131720,16 @@
       "Documentation Link": "https://theipapi.com",
       "Category": "Geocoding",
       "Pricing": "free"
+    },
+    {
+      "API Name": "The Jobs",
+      "Description": "Search US and Canadian jobs and track changes. RapidAPI includes 250 free job records a month.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "no",
+      "Documentation Link": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
+      "Category": "Jobs",
+      "Pricing": "freemium"
     },
     {
       "API Name": "The Keep",
