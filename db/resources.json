@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -94560,6 +94560,16 @@
       "Documentation Link": "https://www.ohdsi.org/web/wiki/doku.php?id=documentation%3Aoverview",
       "Category": "Health",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Observatório de Taxas",
+      "Description": "Free Brazilian economic indicators: BCB SGS series, bank credit rates and ANP fuel prices",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://observatoriodetaxas.tec.br/openapi.json",
+      "Category": "Finance",
+      "Pricing": "free"
     },
     {
       "API Name": "OCBC 360 Interest Rate Calculator",
