@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -155390,6 +155390,16 @@
       "Documentation Link": "https://www.zynxhealth.com/news-resources/developer",
       "Category": "Open Data",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "Leadsets",
+      "Description": "B2B people and company search, contact enrichment, email verification, and website scraping API with remote MCP server. Free tier includes 1,000 free enrichments plus 100 free search records with no card required.",
+      "Auth": "apiKey",
+      "HTTPS": true,
+      "Cors": "unknown",
+      "Documentation Link": "https://www.leadsets.ai/docs/mcp",
+      "Category": "Business",
+      "Pricing": "freemium"
     }
   ]
 }
