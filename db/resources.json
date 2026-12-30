@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -75969,6 +75969,16 @@
       "Cors": "",
       "Documentation Link": "https://apihub.kma.go.kr/",
       "Category": "Weather",
+      "Pricing": "free"
+    },
+    {
+      "API Name": "Korea Public Events",
+      "Description": "Daily-updated list and keyless JSON API of Korean public institution giveaway events and guides.",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://maldives7700-commits.github.io/openapi.json",
+      "Category": "Events",
       "Pricing": "free"
     },
     {
