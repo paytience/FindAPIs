@@ -89973,7 +89973,7 @@
     },
     {
       "API Name": "Nano Node RPC",
-      "Description": "Nano (XNO) balances, blocks and history over JSON-RPC; public node node.somenano.com/proxy, no key",
+      "Description": "Nano (XNO) balances, blocks and history over JSON-RPC; public node nanoslo.0x.no/proxy, no key",
       "Auth": "No",
       "HTTPS": true,
       "Cors": "yes",
