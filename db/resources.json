@@ -1,5 +1,5 @@
 {
-  "count": 15539,
+  "count": 15540,
   "entries": [
     {
       "API Name": "(a9t9) OCR",
@@ -51850,6 +51850,16 @@
       "Documentation Link": "https://www.freshproxies.net",
       "Category": "Security",
       "Pricing": "unknown"
+    },
+    {
+      "API Name": "FreshRemoteRoles",
+      "Description": "Jobs checked for fully remote work, directly from company career pages",
+      "Auth": "No",
+      "HTTPS": true,
+      "Cors": "yes",
+      "Documentation Link": "https://freshremoteroles.com/developers/api",
+      "Category": "Jobs",
+      "Pricing": "free"
     },
     {
       "API Name": "Freshservice",
